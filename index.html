@@ -1,4 +1,4 @@
-<!doctype html>
+  <!doctype html>
 <html lang="id">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -28,6 +28,35 @@
 <button class="btn primary" type="submit">Simpan proyek</button>
 </form><div id="projectMessage" class="notice" aria-live="polite"></div>
 <h3>My Projects</h3><div id="projectsList" class="muted">Memuat proyek...</div>
+<div class="panel" style="margin-top:24px">
+  <h3>AI Text Generator</h3>
+  <p class="muted">Buat ide dan naskah secara otomatis.</p>
+
+  <div class="field">
+    <label for="aiTask">Jenis konten</label>
+    <select id="aiTask">
+      <option value="ide">Ide konten</option>
+      <option value="judul">Judul menarik</option>
+      <option value="naskah">Naskah video</option>
+      <option value="caption">Caption media sosial</option>
+      <option value="prompt">Prompt AI video</option>
+    </select>
+  </div>
+
+  <div class="field">
+    <label for="aiTopic">Topik atau ide</label>
+    <textarea id="aiTopic" placeholder="Contoh: Teknologi pertanian masa depan"></textarea>
+  </div>
+
+  <button class="btn primary" id="generateText" type="button">
+    Buat dengan AI
+  </button>
+
+  <div class="field" style="margin-top:18px">
+    <label for="aiResult">Hasil AI</label>
+    <textarea id="aiResult" placeholder="Hasil akan muncul di sini..." readonly></textarea>
+  </div>
+</div>
 </section>
 <div class="footer">Bejo AI Studio · v0.3 Auth + Project Storage foundation. Fitur generasi video AI belum aktif.</div>
 </main>
